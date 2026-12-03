@@ -1,0 +1,34 @@
+{
+ "title": "Internship shortlist routine (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "instructions": "Career brief for Priya Natarajan (fictional): Information Systems student, graduating May 2027, wants summer 2026 data or IT internships, remote or within 30 miles of Columbus OH, paid only, no sales roles."
+  },
+  {
+   "heading": "Running the radar"
+  },
+  {
+   "say": "Here are five made-up postings: (1) Data Intern, Northwind Freight, Columbus, paid. (2) Sales Development Intern, Brightline, remote, paid. (3) IT Support Intern, St. Brigid Hospital, Columbus, unpaid. (4) Analytics Intern, Kestrel Insurance, remote, paid. (5) Cloud Intern, Seattle only, paid. Which fit my brief and why not the others?"
+  },
+  {
+   "heading": "Tracker"
+  },
+  {
+   "say": "Put the fits into a tracker table: company, role, location, paid, why it fits, status (to apply), next step."
+  },
+  {
+   "heading": "Running it every morning"
+  },
+  {
+   "say": "Write the morning prompt I'd reuse with new postings so the answer always comes back as rows for that tracker."
+  },
+  {
+   "heading": "Reaching out"
+  },
+  {
+   "say": "Draft a 90-word message to a recruiter at Kestrel Insurance about the Analytics Intern role. Mark it as a draft for me to review."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run."
+}
